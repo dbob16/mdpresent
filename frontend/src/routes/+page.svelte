@@ -24,7 +24,7 @@
 <div class="reveal">
   <div class="slides">
     <section data-markdown>
-      <div data-template>
+      <div data-template data-separator-vertical="^\r?\n\*\*\*\r?\n$">
         {data.slidetext}
       </div>
     </section>

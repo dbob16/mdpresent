@@ -20,6 +20,15 @@ Regular paragraphs just have spaces in between.
 - You can use left and right to go back
 - And forth between the slides
 
+***
+
+## Three Stars
+
+- It's not a wanted level but...
+- A way that you can do vertical slides
+- Three asterisks between slides will
+- Make the next a vertical slide instead
+
 ---
 
 ## Fragments
