@@ -1,16 +1,17 @@
 <script lang="ts">
   import Reveal from 'reveal.js';
   import Markdown from 'reveal.js/plugin/markdown';
+  import Notes from 'reveal.js/plugin/notes';
   import 'reveal.js/reveal.css';
   import 'reveal.js/theme/black.css';
   import { onMount } from 'svelte';
 
 
-  let pageTitle = $state('MD-Present by Dilan Gilluly');
+  let pageTitle = $state('MD Present');
   let { data } = $props();
 
   onMount(() => {
-    let deck = new Reveal({ plugins: [Markdown]});
+    let deck = new Reveal({ plugins: [Markdown, Notes]});
     deck.initialize({
       hash: true
     });

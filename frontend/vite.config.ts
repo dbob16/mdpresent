@@ -17,7 +17,7 @@ export default defineConfig({
         assets: '../cmd/dist',
         fallback: 'index.html',
         strict: false,
-        precompress: true
+        precompress: false
       }),
       paths: {
         base: "/web",

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="54.999996mm"
+   height="54.999996mm"
+   viewBox="0 0 54.999996 54.999996"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-1.4457572,-1.8396662)">
+    <g
+       id="g5"
+       transform="translate(-2.1354059,3.1869701)">
+      <path
+         id="rect1"
+         style="fill:#0000ff;stroke:none;stroke-width:0.130025"
+         d="m 15.94543,6.4394002 c -5.19339,0 -9.3742549,3.6230548 -9.3742549,8.1227188 v 23.18182 c 0,4.499663 4.1808649,8.122053 9.3742549,8.122053 h 30.271465 c 5.19339,0 9.374256,-3.62239 9.374256,-8.122053 v -23.18182 c 0,-4.499664 -4.180866,-8.1227188 -9.374256,-8.1227188 z m 3.437304,4.4772098 h 23.396858 c 4.014015,0 7.245522,2.799847 7.245522,6.277675 v 17.917488 c 0,3.477828 -3.231507,6.277675 -7.245522,6.277675 H 19.382734 c -4.014014,0 -7.245523,-2.799847 -7.245523,-6.277675 V 17.194285 c 0,-3.477828 3.231509,-6.277675 7.245523,-6.277675 z" />
+      <text
+         xml:space="preserve"
+         style="font-size:16.4802px;writing-mode:lr-tb;direction:ltr;fill:#0000ff;stroke:none;stroke-width:0.487917"
+         x="16.982349"
+         y="26.321777"
+         id="text2"><tspan
+           id="tspan2"
+           style="font-weight:bold;fill:#0000ff;stroke-width:0.487916"
+           x="16.982349"
+           y="26.321777">MD</tspan></text>
+      <path
+         id="rect3"
+         style="fill:#0000ff;stroke-width:0.0663883"
+         d="m 37.497928,27.867945 -5.687677,5.687677 5.687677,5.687679 v -2.24237 l -3.445307,-3.445309 3.445307,-3.445307 z" />
+      <path
+         id="path5"
+         style="fill:#0000ff;stroke-width:0.0663883"
+         d="m 40.80609,27.867945 5.687677,5.687677 -5.687677,5.687679 v -2.24237 l 3.445307,-3.445309 -3.445307,-3.445307 z" />
+    </g>
+  </g>
+</svg>

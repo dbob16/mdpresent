@@ -1,8 +1,39 @@
-<div class="p-4 mb-[50dvh]">
-<h1 class="text-xl font-bold">Welcome to MarkDown-Present</h1>
-<p>Your solution to locally viewing presentations written in MarkDown.</p>
-<p>Please navigate to which MarkDown document you want to view, relative to where the dir flag is set or the directory in which you ran the command.</p>
-<p>MarkDown-Present is written by <a href="https://dilangilluly.us/" class="text-blue-600 underline">Dilan Gilluly</a>.</p>
-<p>However, I cannot take credit for everything, please give the following their dues:</p>
-<hr>
+<script lang="ts">
+  import Reveal from 'reveal.js';
+  import Markdown from 'reveal.js/plugin/markdown';
+  import Notes from 'reveal.js/plugin/notes';
+  import 'reveal.js/reveal.css';
+  import 'reveal.js/theme/black.css';
+  import { onMount } from 'svelte';
+
+  let pageTitle = $state('MD Present');
+  let { data } = $props();
+
+  onMount(() => {
+    let deck = new Reveal({ plugins: [Markdown, Notes] });
+    deck.initialize({
+      hash: true
+    });
+  });
+</script>
+
+<svelte:head>
+  <title>{pageTitle}</title>
+</svelte:head>
+
+<div class="reveal">
+  <div class="slides">
+    <section data-markdown>
+      <div data-template>
+        {data.slidetext}
+      </div>
+    </section>
+  </div>
 </div>
+
+<style>
+  :root {
+    --r-main-color: var(--color-green-500);
+    --r-heading-color: var(--color-green-500);
+  }
+</style>
