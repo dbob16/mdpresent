@@ -24,5 +24,8 @@ export default defineConfig({
         relative: false
       }
 		})
-	]
+  ],
+  build: {
+    chunkSizeWarningLimit: 2500
+	}
 });
