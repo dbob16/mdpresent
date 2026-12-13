@@ -41,6 +41,6 @@ func main() {
 	MainSrv.Handle("/web/", http.StripPrefix("/web", SPA))
 
 	log.Printf("Listening on http://%s\r\n\r\n", ListenAddr)
-	log.Printf("You can view your presentation at: http://%s/web/%s", ListenAddr, *file)
+	log.Printf("You can view your presentation at: http://%s/web/%s/", ListenAddr, *file)
 	http.ListenAndServe(ListenAddr, MainSrv)
 }
