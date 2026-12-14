@@ -19,7 +19,7 @@ var DistFS embed.FS
 func main() {
 	host := flag.String("host", "127.0.0.1", "Specifies the hostname or IP to listen in on.")
 	port := flag.String("port", "3000", "Specifies the port to listen in on.")
-	dir := flag.String("dir", "", "Specifies the directory to serve both md files and content files out of.")
+	dir := flag.String("dir", ".", "Specifies the directory to serve both md files and content files out of.")
 
 	flag.Parse()
 
