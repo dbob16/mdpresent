@@ -9,6 +9,8 @@ import (
 	"io/fs"
 	"log"
 	"net/http"
+	"os"
+	"path/filepath"
 )
 
 //go:embed all:dist
@@ -18,13 +20,17 @@ func main() {
 	host := flag.String("host", "127.0.0.1", "Specifies the hostname or IP to listen in on.")
 	port := flag.String("port", "3000", "Specifies the port to listen in on.")
 	dir := flag.String("dir", "", "Specifies the directory to serve both md files and content files out of.")
-	file := flag.String("file", "slides.md", "Specifies the default file to link to.")
 
 	flag.Parse()
 
 	ListenAddr := fmt.Sprintf("%s:%s", *host, *port)
 
 	WebFS, err := fs.Sub(DistFS, "dist")
+	if err != nil {
+		log.Fatalln(err.Error())
+	}
+
+	curfiles, err := os.ReadDir(*dir)
 	if err != nil {
 		log.Fatalln(err.Error())
 	}
@@ -41,6 +47,10 @@ func main() {
 	MainSrv.Handle("/web/", http.StripPrefix("/web", SPA))
 
 	log.Printf("Listening on http://%s\r\n\r\n", ListenAddr)
-	log.Printf("You can view your presentation at: http://%s/web/%s/", ListenAddr, *file)
+	for _, entry := range curfiles {
+		if !entry.IsDir() && filepath.Ext(entry.Name()) == ".md" {
+			log.Printf("File %s detected: View at http://%s/web/%s/", entry.Name(), ListenAddr, entry.Name())
+		}
+	}
 	http.ListenAndServe(ListenAddr, MainSrv)
 }
