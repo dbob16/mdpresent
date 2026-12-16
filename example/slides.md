@@ -33,17 +33,17 @@ Regular paragraphs just have spaces in between.
 
 ## Fragments
 
-- You can create a fragment like this <!-- .element: class="fragment" -->
-- If no index is specified <!-- .element: class="fragment" -->
-- They will go in order <!-- .element: class="fragment" -->
+- Fragments with 0 index {{fragment 0}}
+- Will fire in order {{fragment 0}}
 
 ---
 
 ## Fragments, out of order
 
-- go out of order <!-- .element: class="fragment" data-fragment-index="3" -->
-- can make fragments <!-- .element: class="fragment" data-fragment-index="2" -->
-- With the data-fragment-index attribute <!-- .element: class="fragment" data-fragment-index="1" -->
+- In which fragments fire {{fragment 4}}
+- To change the order {{fragment 3}}
+- Of more than 0 {{fragment 2}}
+- You can specify an integer {{fragment 1}}
 
 ---
 
@@ -51,7 +51,7 @@ Regular paragraphs just have spaces in between.
 
 Have Fun!
 
-Remember, this all runs on your local computer
+Remember, this all runs on your local computer {{fragment 0}}
 
 <div class="r-stack">
   <img 

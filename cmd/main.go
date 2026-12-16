@@ -2,6 +2,7 @@ package main
 
 import (
 	"dbob16/mdpresent/internal/files"
+	"dbob16/mdpresent/internal/mdparser"
 	"dbob16/mdpresent/internal/spa"
 	"embed"
 	"flag"
@@ -40,6 +41,10 @@ func main() {
 	// Local File Route
 	LF := files.NewRouter(*dir)
 	MainSrv.Handle("/lf/", http.StripPrefix("/lf", LF))
+
+	// MD Parser Route
+	PF := mdparser.NewRouter(*dir, WebFS)
+	MainSrv.Handle("/pf/", http.StripPrefix("/pf", PF))
 
 	// Web Route and Redirect
 	MainSrv.Handle("/{$}", http.RedirectHandler("/web", http.StatusPermanentRedirect))

@@ -1,6 +1,6 @@
 export const load = async ({ params, fetch }) => {
   let slidetext: string = '';
-  const res = await fetch(('/lf/' + params.path));
+  const res = await fetch(('/pf/' + params.path));
   if (res.ok) {
     slidetext = await res.text();
   } else {
